@@ -1,4 +1,4 @@
-// provider data, synchronized at 2026-11-16T13:12:41.204Z
+// provider data, synchronized at 2026-12-30T08:30:48.582Z
 
 /** Simplified provider entry with scheme patterns and endpoint. */
 export interface SimplifiedProvider {
@@ -9,6 +9,21 @@ export interface SimplifiedProvider {
 }
 
 export const providers: SimplifiedProvider[] = [
+  {
+    "s": [
+      "//11plus.co/posts/*",
+      "//11plus.co/fan-arena/*",
+      "//11plus.co/rules/*",
+      "//11plus.co/notices/*",
+      "//11plus.co/embed/posts/*",
+      "//www.11plus.co/posts/*",
+      "//www.11plus.co/fan-arena/*",
+      "//www.11plus.co/rules/*",
+      "//www.11plus.co/notices/*",
+      "//www.11plus.co/embed/posts/*"
+    ],
+    "e": "//11plus.co/oembed"
+  },
   {
     "s": [
       "//app.1mind.com/embed/*",
@@ -76,6 +91,13 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//www.aistockradars.com/company/*",
+      "//aistockradars.com/company/*"
+    ],
+    "e": "//www.aistockradars.com/api/oembed"
+  },
+  {
+    "s": [
       "//altium.com/viewer/*"
     ],
     "e": "//viewer.altium.com/shell/oembed"
@@ -89,6 +111,7 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//amcharts.page/*/*",
       "//chart.amcharts.com/*/*"
     ],
     "e": "//live.amcharts.com/api/oembed"
@@ -142,6 +165,12 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//artnap.com/artwork/*"
+    ],
+    "e": "//artnap.com/oembed"
+  },
+  {
+    "s": [
       "//*.studio.assemblrworld.com/creation/*",
       "//studio.assemblrworld.com/creation/*",
       "//*.app-edu.assemblrworld.com/Creation/*",
@@ -152,6 +181,12 @@ export const providers: SimplifiedProvider[] = [
       "//*.assemblrworld.com/Creation/*"
     ],
     "e": "//studio.assemblrworld.com/api/oembed"
+  },
+  {
+    "s": [
+      "//assistloop.ai/embed/canva/*"
+    ],
+    "e": "//assistloop.ai/api/oembed"
   },
   {
     "s": [
@@ -253,13 +288,6 @@ export const providers: SimplifiedProvider[] = [
       "//beta.quellensuche.de/*"
     ],
     "e": "//beta.quellensuche.de/api/oembed"
-  },
-  {
-    "s": [
-      "//biqapp.net/f/*",
-      "//www.biqapp.net/f/*"
-    ],
-    "e": "//biqapp.net/api/oembed"
   },
   {
     "s": [],
@@ -380,6 +408,13 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//canvastera.com/s/*",
+      "//www.canvastera.com/s/*"
+    ],
+    "e": "//canvastera.com/oembed"
+  },
+  {
+    "s": [
       "//carbon.music/*",
       "//www.carbon.music/*"
     ],
@@ -392,6 +427,13 @@ export const providers: SimplifiedProvider[] = [
       "//carbonvoice.app/c/*"
     ],
     "e": "//carbonvoice.app/api/oembed"
+  },
+  {
+    "s": [
+      "//www.cassetta.fm/post/*",
+      "//cassetta.fm/post/*"
+    ],
+    "e": "//www.cassetta.fm/api/oembed"
   },
   {
     "s": [
@@ -482,6 +524,12 @@ export const providers: SimplifiedProvider[] = [
       "//clyp.it/playlist/*"
     ],
     "e": "//api.clyp.it/oembed/"
+  },
+  {
+    "s": [
+      "//codebender.cc/project*"
+    ],
+    "e": "//codebender.cc/oembed"
   },
   {
     "s": [
@@ -717,6 +765,34 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//eshendetesia.com/businesses/*",
+      "//eshendetesia.com/posts/*",
+      "//eshendetesia.com/doctor/*",
+      "//eshendetesia.com/events/*",
+      "//eshendetesia.com/jobs/*",
+      "//eshendetesia.com/commerce/product/*",
+      "//eshendetesia.com/commerce/classified/*",
+      "//eshendetesia.com/services/modules/*",
+      "//eshendetesia.com/s/*"
+    ],
+    "e": "//eshendetesia.com/api/v1/seo/oembed"
+  },
+  {
+    "s": [
+      "//e-shendetesia.com/businesses/*",
+      "//e-shendetesia.com/posts/*",
+      "//e-shendetesia.com/doctor/*",
+      "//e-shendetesia.com/events/*",
+      "//e-shendetesia.com/jobs/*",
+      "//e-shendetesia.com/commerce/product/*",
+      "//e-shendetesia.com/commerce/classified/*",
+      "//e-shendetesia.com/services/modules/*",
+      "//e-shendetesia.com/s/*"
+    ],
+    "e": "//e-shendetesia.com/api/v1/seo/oembed"
+  },
+  {
+    "s": [
       "//ethfiddle.com/*"
     ],
     "e": "//ethfiddle.com/services/oembed/"
@@ -788,6 +864,12 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//faxo.com/*"
+    ],
+    "e": "//faxo.com/oembed"
+  },
+  {
+    "s": [
       "//haus.fazen.co/embed/music/*"
     ],
     "e": "//haus.fazen.co/api/oembed"
@@ -838,6 +920,12 @@ export const providers: SimplifiedProvider[] = [
       "//*.*.flickr.com/*/*"
     ],
     "e": "//www.flickr.com/services/oembed/"
+  },
+  {
+    "s": [
+      "//flipbookmaker.co/v/*"
+    ],
+    "e": "//flipbookmaker.co/oembed"
   },
   {
     "s": [
@@ -918,6 +1006,13 @@ export const providers: SimplifiedProvider[] = [
       "//fritube.ch/v/*"
     ],
     "e": "//fritube.ch/services/oembed"
+  },
+  {
+    "s": [
+      "//fullscreencountdown.com/*",
+      "//www.fullscreencountdown.com/*"
+    ],
+    "e": "//fullscreencountdown.com/oembed"
   },
   {
     "s": [
@@ -1118,13 +1213,21 @@ export const providers: SimplifiedProvider[] = [
   {
     "s": [
       "//*.videocdn.net/player/*",
-      "//*.euvideocdn.com/player/*"
+      "//*.videocdn.net/watch/video/*",
+      "//*.videocdn.net/watch/live/*",
+      "//*.euvideocdn.com/player/*",
+      "//*.euvideocdn.com/watch/video/*",
+      "//*.euvideocdn.com/watch/live/*"
     ],
     "e": "//app.ignitevideo.cloud/api/oembed"
   },
   {
     "s": [
-      "//www.iheart.com/podcast/*/*"
+      "//www.iheart.com/podcast/*",
+      "//www.iheart.com/live/*",
+      "//www.iheart.com/artist/*",
+      "//www.iheart.com/playlist/*",
+      "//www.iheart.com/favorites/*"
     ],
     "e": "//www.iheart.com/oembed"
   },
@@ -1338,6 +1441,13 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//lepoly.com/*/assets/*",
+      "//lepoly.com/s/*"
+    ],
+    "e": "//lepoly.com/oembed"
+  },
+  {
+    "s": [
       "//pod.univ-lille.fr/video/*"
     ],
     "e": "//pod.univ-lille.fr/video/oembed"
@@ -1373,6 +1483,14 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//longplayplatform.com/browse/*",
+      "//longplayplatform.com/embed/*",
+      "//longplayplatform.com/u/*/c/*"
+    ],
+    "e": "//longplayplatform.com/oembed"
+  },
+  {
+    "s": [
       "//loom.com/i/*",
       "//loom.com/share/*"
     ],
@@ -1398,6 +1516,12 @@ export const providers: SimplifiedProvider[] = [
       "//*.lumiere.is/v/*"
     ],
     "e": "//admin.lumiere.is/api/services/oembed"
+  },
+  {
+    "s": [
+      "//mado.show/d/*"
+    ],
+    "e": "//mado.show/api/oembed"
   },
   {
     "s": [
@@ -1506,6 +1630,12 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//moob.app/p/*"
+    ],
+    "e": "//moob.app/api/oembed"
+  },
+  {
+    "s": [
       "//musicboxmaniacs.com/explore/melody/*"
     ],
     "e": "//musicboxmaniacs.com/embed/"
@@ -1522,12 +1652,6 @@ export const providers: SimplifiedProvider[] = [
       "//embed.mysqlexplain.com/explain/*"
     ],
     "e": "//api.mysqlexplain.com/v2/oembed.json"
-  },
-  {
-    "s": [
-      "//namchey.com/embeds/*"
-    ],
-    "e": "//namchey.com/api/oembed"
   },
   {
     "s": [
@@ -1601,9 +1725,28 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//netforge.ai/b/*",
+      "//www.netforge.ai/b/*"
+    ],
+    "e": "//netforge.ai/oembed"
+  },
+  {
+    "s": [
       "//*.nfb.ca/film/*"
     ],
     "e": "//www.nfb.ca/remote/services/oembed/"
+  },
+  {
+    "s": [
+      "//ninjascore.com/match/*",
+      "//ninjascore.com/*/match/*",
+      "//ninjascore.com/league/*",
+      "//ninjascore.com/*/league/*",
+      "//ninjascore.com/team/*",
+      "//ninjascore.com/*/team/*",
+      "//ninjascore.com/embed/*"
+    ],
+    "e": "//ninjascore.com/oembed"
   },
   {
     "s": [
@@ -1667,6 +1810,13 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//offsetmap.com/embed/chart*",
+      "//offsetmap.com/embed/map*"
+    ],
+    "e": "//offsetmap.com/oembed"
+  },
+  {
+    "s": [
       "//omniscope.me/*"
     ],
     "e": "//omniscope.me/_global_/oembed/json"
@@ -1711,6 +1861,12 @@ export const providers: SimplifiedProvider[] = [
       "//outplayed.tv/media/*"
     ],
     "e": "//outplayed.tv/oembed"
+  },
+  {
+    "s": [
+      "//outset-vtt.gg/compendium/srd-5.2/*"
+    ],
+    "e": "//outset-vtt.gg/api/public/oembed"
   },
   {
     "s": [
@@ -1897,6 +2053,14 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//record.so/r/*",
+      "//record.so/embed/*",
+      "//record.so/p/*"
+    ],
+    "e": "//api.record.so/oembed"
+  },
+  {
+    "s": [
       "//reddit.com/r/*/comments/*/*",
       "//www.reddit.com/r/*/comments/*/*"
     ],
@@ -1921,6 +2085,12 @@ export const providers: SimplifiedProvider[] = [
       "//rwire.com/*"
     ],
     "e": "//publisher.releasewire.com/oembed/"
+  },
+  {
+    "s": [
+      "//rendermate.com/link/*"
+    ],
+    "e": "//rendermate.com/oembed"
   },
   {
     "s": [
@@ -2149,6 +2319,12 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//smol.xyz/*"
+    ],
+    "e": "//smol.xyz/oembed"
+  },
+  {
+    "s": [
       "//www.smrthi.com/book/*"
     ],
     "e": "//www.smrthi.com/api/oembed"
@@ -2158,6 +2334,13 @@ export const providers: SimplifiedProvider[] = [
       "//*.smugmug.com/*"
     ],
     "e": "//api.smugmug.com/services/oembed/"
+  },
+  {
+    "s": [
+      "//*.socialcast.se/b/*",
+      "//*.socialcast.se/embed/*"
+    ],
+    "e": "//api.socialcast.se/v2/public/oembed"
   },
   {
     "s": [
@@ -2252,6 +2435,12 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//strawpoll.com/*"
+    ],
+    "e": "//strawpoll.com/api/oembed"
+  },
+  {
+    "s": [
       "//streamable.com/*"
     ],
     "e": "//api.streamable.com/oembed.json"
@@ -2267,7 +2456,7 @@ export const providers: SimplifiedProvider[] = [
     "s": [
       "//streetartcities.com/markers/*"
     ],
-    "e": "//oembed.streetartcities.com/oembed"
+    "e": "//streetartcities.com/oembed"
   },
   {
     "s": [
@@ -2341,6 +2530,8 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
+      "//www.tella.com/video/*",
+      "//tella.com/video/*",
       "//www.tella.tv/video/*",
       "//tella.video/*"
     ],
@@ -2379,6 +2570,19 @@ export const providers: SimplifiedProvider[] = [
       "//theysaidso.com/image/*"
     ],
     "e": "//theysaidso.com/extensions/oembed/"
+  },
+  {
+    "s": [
+      "//www.threads.com/*/post/*",
+      "//threads.com/*/post/*",
+      "//www.threads.com/t/*",
+      "//threads.com/t/*",
+      "//www.threads.net/*/post/*",
+      "//threads.net/*/post/*",
+      "//www.threads.net/t/*",
+      "//threads.net/t/*"
+    ],
+    "e": "//graph.threads.com/v1.0/oembed"
   },
   {
     "s": [
@@ -2473,7 +2677,8 @@ export const providers: SimplifiedProvider[] = [
   },
   {
     "s": [
-      "//*.tumblr.com/post/*"
+      "//*.tumblr.com/post/*",
+      "//www.tumblr.com/*"
     ],
     "e": "//www.tumblr.com/oembed/1.0"
   },
@@ -2746,6 +2951,16 @@ export const providers: SimplifiedProvider[] = [
       "//www.wikitolica.com/*/*/"
     ],
     "e": "//www.wikitolica.com/oembed"
+  },
+  {
+    "s": [
+      "//wimsta.com/*-calculator/",
+      "//wimsta.com/*-formula/",
+      "//wimsta.com/220-minus-age/",
+      "//wimsta.com/max-heart-rate-women/",
+      "//wimsta.com/embed/*/"
+    ],
+    "e": "//wimsta.com/oembed"
   },
   {
     "s": [
